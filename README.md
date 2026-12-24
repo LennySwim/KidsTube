@@ -1,8 +1,6 @@
 # KidsTube
 Lightweight Kotlin WebView wrapper to run YouTube Kids on Amazon Fire OS without Google Play Services.
-# KidsTube
 
-A simple Kotlin WebView app I made so YouTube Kids works on an Amazon Fire tablet without having to install Google Play Services.
 
 ## Why I made it
 Fire tablets don't have Google Play Services out of the box, and Amazon Kids profiles block normal web browsers. I threw this together to wrap the YouTube Kids site into a regular Android APK so I could sideload it onto the parent profile and share it straight to a kid's profile.
